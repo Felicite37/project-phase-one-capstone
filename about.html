@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Book Explorer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/3/33/Dora_the_Explorer_book_cover.jpg" type="image/png">
+</head>
+<body class="bg-orange-50 text-gray-800">
+
+ 
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-orange-600">Book Explorer</h1>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="Home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="Favorites.html" class="hover:text-orange-500">Favorites</a></li>
+        <li><a href="About.html" class="text-orange-600 font-semibold">About</a></li>
+      </ul>
+   
+      <button class="md:hidden block text-orange-600 focus:outline-none" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+        </svg>
+      </button>
+    </div>
+   
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+      <ul class="flex flex-col space-y-2 p-4">
+        <li><a href="Home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="Favorites.html" class="hover:text-orange-500">Favorites</a></li>
+        <li><a href="About.html" class="text-orange-600 font-semibold">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container mx-auto py-12 px-4">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-12">
+    
+      <div class="flex justify-center">
+        <img src="image.jpg" 
+             alt="Book Explorer" 
+             class="rounded-lg shadow-lg w-full max-w-md object-cover">
+      </div>
+      
+  
+      <div class="space-y-4">
+        <h3 class="text-2xl md:text-3xl font-semibold text-orange-600">Discover Your Next Great Read</h3>
+        <p class="text-gray-700 text-base md:text-lg">
+          <strong>Book Explorer</strong> helps you discover and organize your favorite books in one place.
+        </p>
+        <p class="text-gray-700 text-base md:text-lg">
+          Search millions of books, save your favorites, and build your personal reading collection.
+        </p>
+        <p class="text-gray-700 text-base md:text-lg">
+          Built with modern web technologies for a seamless reading experience.
+        </p>
+      </div>
+    </div>
+    
+    <div class="mt-12">
+      <h3 class="text-2xl md:text-3xl font-bold text-center mb-8 text-orange-700">Features</h3>
+    
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    
+        <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+          <h4 class="text-xl font-semibold mb-3 text-orange-600">Search Books</h4>
+          <p class="text-gray-700">Search and discover books from Google Books library with millions of titles.</p>
+        </div>
+    
+        <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+          <h4 class="text-xl font-semibold mb-3 text-orange-600">Save Favorites</h4>
+          <p class="text-gray-700">Save your favorite books for easy access and build your personal collection.</p>
+        </div>
+        
+  
+        <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+          <h4 class="text-xl font-semibold mb-3 text-orange-600">Responsive Design</h4>
+          <p class="text-gray-700">Works seamlessly on mobile, tablet, and desktop devices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="py-6 text-center mt-40">
+    <p>&copy; 2025 Book Explorer. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
