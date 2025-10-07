@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorites - Book Explorer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/3/33/Dora_the_Explorer_book_cover.jpg" type="image/png">
+</head>
+<body class="bg-orange-50 text-gray-800">
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-orange-600">Book Explorer</h1>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="Home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="Favorites.html" class="text-orange-600 font-semibold">Favorites</a></li>
+        <li><a href="About.html" class="hover:text-orange-500">About</a></li>
+      </ul>
+  
+      <button class="md:hidden block text-orange-600 focus:outline-none" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+        </svg>
+      </button>
+    </div>
+    
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+      <ul class="flex flex-col space-y-2 p-4">
+        <li><a href="Home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="Favorites.html" class="text-orange-600 font-semibold">Favorites</a></li>
+        <li><a href="About.html" class="hover:text-orange-500">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container mx-auto py-12 px-4">
+    <h2 class="text-3xl font-bold text-center mb-8 text-orange-700">My Favorite Books</h2>
+    
+    <div id="favorites-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      
+    </div>
+  </section>
+  <footer class="py-6 text-center mt-20">
+    <p>&copy; 2025 Book Explorer. All rights reserved.</p>
+  </footer>
+
+
+  <script src="../LAB2/favorites.js"></script>
+
+</body>
+</html>
+
